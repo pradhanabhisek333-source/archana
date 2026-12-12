@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { useConversation } from "@elevenlabs/react";
+import { conversationprovider,useConversation } from "@elevenlabs/react";
 
 type Line = { id: number; role: "user" | "agent"; text: string };
 
