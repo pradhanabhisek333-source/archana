@@ -1,11 +1,11 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { conversationprovider,useConversation } from "@elevenlabs/react";
+import { Conversationprovider,useConversation } from "@elevenlabs/react";
 
 type Line = { id: number; role: "user" | "agent"; text: string };
 
- function jarvis Home() {
+ function Jarvis () {
   const [lines, setLines] = useState<Line[]>([]);
   const [error, setError] = useState<string | null>(null);
   const [thinking, setThinking] = useState(false);
