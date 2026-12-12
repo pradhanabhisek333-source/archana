@@ -5,7 +5,7 @@ import { conversationprovider,useConversation } from "@elevenlabs/react";
 
 type Line = { id: number; role: "user" | "agent"; text: string };
 
-export default function Home() {
+ function jarvis Home() {
   const [lines, setLines] = useState<Line[]>([]);
   const [error, setError] = useState<string | null>(null);
   const [thinking, setThinking] = useState(false);
@@ -123,5 +123,12 @@ export default function Home() {
         ))}
       </div>
     </main>
+  );
+}
+export default function Home() {
+  return (
+    <ConversationProvider>
+      <Jarvis />
+    </ConversationProvider>
   );
 }
